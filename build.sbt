@@ -1,7 +1,7 @@
 import com.typesafe.tools.mima.core._
 
 val catsVersion = "2.13.0"
-val munitVersion = "1.3.6"
+val munitVersion = "1.3.7"
 val munitDisciplineVersion = "2.0.0"
 val scalacheckVersion = "1.20.0"
 val algebraVersion = "2.13.0"
